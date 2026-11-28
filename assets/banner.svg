@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sahil Pahuja — Data Engineer, Python Developer, MLOps">
+  <title>Sahil Pahuja — Data Engineer // Python Developer // MLOps</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0612"/>
+      <stop offset="0.55" stop-color="#1a0b2e"/>
+      <stop offset="1" stop-color="#0a0612"/>
+    </linearGradient>
+    <pattern id="hex" width="42" height="48.5" patternUnits="userSpaceOnUse" patternTransform="scale(1)">
+      <path d="M21 1 L40 12 L40 36 L21 47 L2 36 L2 12 Z" fill="none" stroke="#7b3fe4" stroke-opacity="0.16" stroke-width="1"/>
+      <path d="M21 25 L42 37 M21 25 L0 37 M21 25 L21 1" fill="none" stroke="#7b3fe4" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0612" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a0612" stop-opacity="0.85"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Courier New', Courier, monospace; }
+      .serif { font-family: 'Times New Roman', Georgia, serif; font-weight: 900; }
+      .blink { animation: blink 1.4s steps(2, start) infinite; }
+      @keyframes blink { to { visibility: hidden; } }
+      .scan { animation: scan 6s linear infinite; }
+      @keyframes scan { from { transform: translateY(-20px); } to { transform: translateY(340px); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#hex)"/>
+  <rect x="720" width="480" height="320" fill="url(#fade)"/>
+
+  <!-- scanline -->
+  <rect class="scan" x="0" y="0" width="1200" height="2" fill="#3dff8a" opacity="0.10"/>
+
+  <!-- frame -->
+  <rect x="14" y="14" width="1172" height="292" fill="none" stroke="#ff6a00" stroke-width="2"/>
+  <path d="M14 46 V14 H46 M1154 14 H1186 V46 M1186 274 V306 H1154 M46 306 H14 V274" fill="none" stroke="#ff6a00" stroke-width="6"/>
+
+  <!-- top status strip -->
+  <rect x="14" y="14" width="1172" height="30" fill="#ff6a00"/>
+  <text x="34" y="35" class="mono" font-size="15" font-weight="700" fill="#0a0612" letter-spacing="3">PILOT FILE  //  ACTIVE</text>
+  <text x="1166" y="35" class="mono" font-size="15" font-weight="700" fill="#0a0612" text-anchor="end" letter-spacing="3">INDORE · IN</text>
+
+  <!-- title block: purple offset + orange -->
+  <g transform="translate(0,0)">
+    <text x="62" y="168" class="serif" font-size="92" fill="#7b3fe4" textLength="720" lengthAdjust="spacingAndGlyphs" transform="translate(5,4)">SAHIL PAHUJA</text>
+    <text x="62" y="168" class="serif" font-size="92" fill="#ff6a00" textLength="720" lengthAdjust="spacingAndGlyphs">SAHIL PAHUJA</text>
+  </g>
+
+  <!-- subtitle -->
+  <text x="64" y="212" class="mono" font-size="24" font-weight="700" fill="#3dff8a" letter-spacing="2">DATA ENGINEER  //  PYTHON DEV  //  MLOPS</text>
+
+  <!-- bottom info -->
+  <line x1="64" y1="238" x2="760" y2="238" stroke="#ff6a00" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="64" y="268" class="mono" font-size="17" fill="#c9b8ff" letter-spacing="1.5">B.TECH CSIT  ·  AITR, INDORE</text>
+  <text x="64" y="290" class="mono" font-size="14" fill="#8a7ab8" letter-spacing="1.5">PIPELINES  ·  ML SYSTEMS  ·  SECURITY LABS</text>
+
+  <!-- right: focus areas (no levels implied) -->
+  <g class="mono" font-size="16" letter-spacing="2.5">
+    <text x="860" y="96" fill="#ff6a00" font-weight="700">FOCUS</text>
+    <text x="860" y="128" fill="#c9b8ff">&gt; DATA PIPELINES</text>
+    <text x="860" y="156" fill="#c9b8ff">&gt; ML SYSTEMS</text>
+    <text x="860" y="184" fill="#c9b8ff">&gt; MLOPS</text>
+    <text x="860" y="212" fill="#c9b8ff">&gt; DEVSECOPS</text>
+  </g>
+
+  <!-- status -->
+  <circle class="blink" cx="866" cy="268" r="6" fill="#3dff8a"/>
+  <text x="882" y="274" class="mono" font-size="17" font-weight="700" fill="#3dff8a" letter-spacing="3">STATUS: ONLINE</text>
+</svg>
