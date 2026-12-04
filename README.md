@@ -50,7 +50,7 @@ I build data pipelines, ML systems and security labs in Python. I like projects 
 ## `> FEATURED OPERATIONS`
 
 ### 💧 Aqua Aegis — Water Quality Assessment using ML and Real-Time Monitoring
-*Status: in development · repository coming soon*
+[`TEAM Aegis 🛡️`](https://github.com/sahilpahuja2234-ai/Aqua-AEGIS-) · Team project
 
 A water quality platform that combines public monitoring data (CPCB / NWMP), a Water Quality Index, and ML models with SHAP explainability. A hardware sensor module will feed a live dashboard placed next to a drinking-water tap.
 
