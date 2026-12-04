@@ -5,7 +5,7 @@
 <br/>
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-sahil__pahuja-FF6A00?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a0b2e)](https://leetcode.com/u/sahil_pahuja/)
-[![Chess.com](https://img.shields.io/badge/Chess.com-1800_Rapid-3DFF8A?style=for-the-badge&logo=chessdotcom&logoColor=white&labelColor=1a0b2e)](#-competitive-arena)
+[![Chess.com](https://img.shields.io/badge/Chess.com-1800_Rapid-3DFF8A?style=for-the-badge&logo=chessdotcom&logoColor=white&labelColor=1a0b2e)]([#-competitive-arena](https://www.chess.com/member/slayersahil2234))
 [![AGNITIA 2026](https://img.shields.io/badge/AGNITIA_2026-Finalist-7B3FE4?style=for-the-badge&labelColor=1a0b2e)](#-battle-record)
 
 </div>
