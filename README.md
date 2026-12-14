@@ -25,7 +25,7 @@ I build data pipelines, ML systems and security labs in Python. I like projects 
 
 ## `> CASE MAINFRAME`
 
-<img src="assets/mainframe.svg" width="100%" alt="Animated console cycling through my five projects">
+<img src="assets/mainframe.svg" width="100%" alt="Animated console cycling through my projects">
 
 ---
 
@@ -41,10 +41,11 @@ I build data pipelines, ML systems and security labs in Python. I like projects 
 
 *Click a folder to open the case file.*
 
+<!-- projects:start -->
 <details>
 <summary><b>📁 CASE 01: Aqua Aegis</b> &nbsp;<code>ACTIVE</code></summary>
 <br>
-<img src="assets/case01.svg" width="100%" alt="Aqua Aegis case file">
+<img src="assets/case-aqua-aegis.svg" width="100%" alt="Aqua Aegis case file">
 
 ### 💧 Aqua Aegis — Water Quality Assessment using ML and Real-Time Monitoring
 [`TEAM Aegis 🛡️`](https://github.com/sahilpahuja2234-ai/Aqua-AEGIS-) · Team project
@@ -58,7 +59,7 @@ A water quality platform that combines public monitoring data (CPCB / NWMP), a W
 <details>
 <summary><b>📁 CASE 02: NIVARA</b> &nbsp;<code>FINALIST</code></summary>
 <br>
-<img src="assets/case02.svg" width="100%" alt="NIVARA case file">
+<img src="assets/case-nivara.svg" width="100%" alt="NIVARA case file">
 
 ### 🛡️ NIVARA — DevSecOps Digital Twin *(AGNITIA 2026)*
 [`TEAM-NIVARA`](https://github.com/sahilpahuja2234-ai/TEAM-NIVARA) · Team project
@@ -72,7 +73,7 @@ An isolated Docker-based security lab. It deploys a reproducible digital twin of
 <details>
 <summary><b>📁 CASE 03: MPLADS Intelligence</b> &nbsp;<code>SIH 2026</code></summary>
 <br>
-<img src="assets/case03.svg" width="100%" alt="MPLADS Intelligence case file">
+<img src="assets/case-mplads-intelligence.svg" width="100%" alt="MPLADS Intelligence case file">
 
 ### 🏛️ MPLADS Intelligence — Fraud & Anomaly Detection
 [`mplads-intelligence`](https://github.com/sahilpahuja2234-ai/mplads-intelligence) · Team project · SIH 2026 (Problem ID 26102)
@@ -86,7 +87,7 @@ An AI system that detects anomalies and fraud patterns in MPLADS (Member of Parl
 <details>
 <summary><b>📁 CASE 04: Chess Archive Database</b> &nbsp;<code>CLOSED</code></summary>
 <br>
-<img src="assets/case04.svg" width="100%" alt="Chess Archive Database case file">
+<img src="assets/case-chess-archive-database.svg" width="100%" alt="Chess Archive Database case file">
 
 ### ♟️ Chess Archive Database
 [`chess-archive-sql`](https://github.com/sahilpahuja2234-ai/chess-archive-sql) · Final project, *CS50's Introduction to Databases with SQL*
@@ -100,7 +101,7 @@ A normalized SQLite database of rated games from the Lichess open database. It h
 <details>
 <summary><b>📁 CASE 05: CyberApp</b> &nbsp;<code>PLAYABLE</code></summary>
 <br>
-<img src="assets/case05.svg" width="100%" alt="CyberApp case file">
+<img src="assets/case-cyberapp.svg" width="100%" alt="CyberApp case file">
 
 ### 🎮 CyberApp — Phishing Detection Game
 [`Cyber_App`](https://github.com/sahilpahuja2234-ai/Cyber_App)
@@ -110,6 +111,7 @@ A cybersecurity awareness game with a neon-cyberpunk UI. You work through a simu
 `Python` `Pygame`
 
 </details>
+<!-- projects:end -->
 
 ---
 
