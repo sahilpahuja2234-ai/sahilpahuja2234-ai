@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294 34" width="294" height="34" role="img" aria-label="AGNITIA 2026: FINALIST">
+<style>text{font-family:'Courier New',ui-monospace,monospace;font-weight:700}
+.blink{animation:bl 1.1s steps(2,start) infinite}@keyframes bl{to{visibility:hidden}}
+.led{animation:l 1.4s ease-in-out infinite}@keyframes l{50%{opacity:.25}}.sh{animation:s 3s linear infinite}@keyframes s{to{transform:translateX(354px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="294" height="34" fill="#0f0819"/><rect x="1.5" y="1.5" width="291" height="31" fill="none" stroke="#b48cff" stroke-width="2"/><circle class="led" cx="18" cy="17" r="5" fill="#b48cff"/><text x="34" y="23" font-size="16" fill="#b48cff" text-anchor="start" >AGNITIA 2026: FINALIST</text><rect class="sh" x="-30" y="2" width="18" height="30" fill="#b48cff" opacity=".25"/></svg>

@@ -4,9 +4,7 @@
 
 <br/>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-sahil__pahuja-FF6A00?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a0b2e)](https://leetcode.com/u/sahil_pahuja/)
-[![Chess.com](https://img.shields.io/badge/Chess.com-1800_Rapid-3DFF8A?style=for-the-badge&logo=chessdotcom&logoColor=white&labelColor=1a0b2e)](https://www.chess.com/member/slayersahil2234))
-[![AGNITIA 2026](https://img.shields.io/badge/AGNITIA_2026-Finalist-7B3FE4?style=for-the-badge&labelColor=1a0b2e)](#-battle-record)
+<a href="https://leetcode.com/u/sahil_pahuja/"><img src="assets/badge-leetcode.svg" alt="LeetCode: sahil_pahuja"></a> <a href="https://www.chess.com/member/slayersahil2234"><img src="assets/badge-chess.svg" alt="Chess.com: 1800 Rapid"></a> <a href="#-battle-record"><img src="assets/badge-agnitia.svg" alt="AGNITIA 2026 Finalist"></a>
 
 </div>
 
@@ -25,29 +23,28 @@ I build data pipelines, ML systems and security labs in Python. I like projects 
 
 ---
 
-## `> ARSENAL`
+## `> CASE MAINFRAME`
 
-**Languages**
+<img src="assets/mainframe.svg" width="100%" alt="Animated console cycling through my five projects">
 
-![Python](https://img.shields.io/badge/Python-FF6A00?style=for-the-badge&logo=python&logoColor=white&labelColor=1a0b2e)
-![C++](https://img.shields.io/badge/C++-FF6A00?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=1a0b2e)
+---
 
-**Databases**
+## `> CONTRIBUTION RADAR`
 
-![SQLite](https://img.shields.io/badge/SQLite-7B3FE4?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1a0b2e)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7B3FE4?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=1a0b2e)
-![MySQL](https://img.shields.io/badge/MySQL-7B3FE4?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a0b2e)
+<a href="https://raw.githubusercontent.com/sahilpahuja2234-ai/sahilpahuja2234-ai/main/assets/contributions.svg"><img src="assets/contributions.svg" width="100%" alt="Animated radar of my GitHub contributions"></a>
 
-**Libraries & Frameworks**
-
-![pandas](https://img.shields.io/badge/pandas-3DFF8A?style=for-the-badge&logo=pandas&logoColor=black&labelColor=1a0b2e)
-![NumPy](https://img.shields.io/badge/NumPy-3DFF8A?style=for-the-badge&logo=numpy&logoColor=black&labelColor=1a0b2e)
-![Streamlit](https://img.shields.io/badge/Streamlit-3DFF8A?style=for-the-badge&logo=streamlit&logoColor=black&labelColor=1a0b2e)
-![FastAPI](https://img.shields.io/badge/FastAPI-3DFF8A?style=for-the-badge&logo=fastapi&logoColor=black&labelColor=1a0b2e)
+<sub>Click the radar to open it full size, then hover a square to see that day. Redrawn daily.</sub>
 
 ---
 
 ## `> FEATURED OPERATIONS`
+
+*Click a folder to open the case file.*
+
+<details>
+<summary><b>📁 CASE 01: Aqua Aegis</b> &nbsp;<code>ACTIVE</code></summary>
+<br>
+<img src="assets/case01.svg" width="100%" alt="Aqua Aegis case file">
 
 ### 💧 Aqua Aegis — Water Quality Assessment using ML and Real-Time Monitoring
 [`TEAM Aegis 🛡️`](https://github.com/sahilpahuja2234-ai/Aqua-AEGIS-) · Team project
@@ -56,7 +53,12 @@ A water quality platform that combines public monitoring data (CPCB / NWMP), a W
 
 `Python` `GeoPandas` `scikit-learn` `SHAP` `Streamlit` `ESP32`
 
----
+</details>
+
+<details>
+<summary><b>📁 CASE 02: NIVARA</b> &nbsp;<code>FINALIST</code></summary>
+<br>
+<img src="assets/case02.svg" width="100%" alt="NIVARA case file">
 
 ### 🛡️ NIVARA — DevSecOps Digital Twin *(AGNITIA 2026)*
 [`TEAM-NIVARA`](https://github.com/sahilpahuja2234-ai/TEAM-NIVARA) · Team project
@@ -65,7 +67,12 @@ An isolated Docker-based security lab. It deploys a reproducible digital twin of
 
 `Python` `FastAPI` `SQLite` `Rust` `Docker` `GitHub Actions` `Trivy` `Gitleaks`
 
----
+</details>
+
+<details>
+<summary><b>📁 CASE 03: MPLADS Intelligence</b> &nbsp;<code>SIH 2026</code></summary>
+<br>
+<img src="assets/case03.svg" width="100%" alt="MPLADS Intelligence case file">
 
 ### 🏛️ MPLADS Intelligence — Fraud & Anomaly Detection
 [`mplads-intelligence`](https://github.com/sahilpahuja2234-ai/mplads-intelligence) · Team project · SIH 2026 (Problem ID 26102)
@@ -74,7 +81,12 @@ An AI system that detects anomalies and fraud patterns in MPLADS (Member of Parl
 
 `Python` `FastAPI` `SQLAlchemy` `SQLite` `scikit-learn` `React` `TypeScript`
 
----
+</details>
+
+<details>
+<summary><b>📁 CASE 04: Chess Archive Database</b> &nbsp;<code>CLOSED</code></summary>
+<br>
+<img src="assets/case04.svg" width="100%" alt="Chess Archive Database case file">
 
 ### ♟️ Chess Archive Database
 [`chess-archive-sql`](https://github.com/sahilpahuja2234-ai/chess-archive-sql) · Final project, *CS50's Introduction to Databases with SQL*
@@ -83,7 +95,12 @@ A normalized SQLite database of rated games from the Lichess open database. It h
 
 `SQLite` `SQL` `Python`
 
----
+</details>
+
+<details>
+<summary><b>📁 CASE 05: CyberApp</b> &nbsp;<code>PLAYABLE</code></summary>
+<br>
+<img src="assets/case05.svg" width="100%" alt="CyberApp case file">
 
 ### 🎮 CyberApp — Phishing Detection Game
 [`Cyber_App`](https://github.com/sahilpahuja2234-ai/Cyber_App)
@@ -91,6 +108,26 @@ A normalized SQLite database of rated games from the Lichess open database. It h
 A cybersecurity awareness game with a neon-cyberpunk UI. You work through a simulated inbox, inspect sender, links and attachments, and decide which emails to keep or report. It has scoring, saved high scores and two playable levels, with more on the way.
 
 `Python` `Pygame`
+
+</details>
+
+---
+
+## `> ARSENAL`
+
+**Languages**
+
+<img src="assets/badge-python.svg" alt="Python"> <img src="assets/badge-cpp.svg" alt="C++">
+
+**Databases**
+
+<img src="assets/badge-sqlite.svg" alt="SQLite"> <img src="assets/badge-postgresql.svg" alt="PostgreSQL"> <img src="assets/badge-mysql.svg" alt="MySQL">
+
+**Libraries & Frameworks**
+
+<img src="assets/badge-pandas.svg" alt="pandas"> <img src="assets/badge-numpy.svg" alt="NumPy"> <img src="assets/badge-streamlit.svg" alt="Streamlit"> <img src="assets/badge-fastapi.svg" alt="FastAPI">
+
+<img src="assets/evidence-board.svg" width="100%" alt="Board linking tools to projects">
 
 ---
 
@@ -101,6 +138,8 @@ A cybersecurity awareness game with a neon-cyberpunk UI. You work through a simu
 | 🏁 | **AGNITIA 2026** — Finalist with Team NIVARA (36-hour national-level hackathon, PIEMR Indore) |
 | ⚡ | **Summer of Code 2026** — Multi-modal video auditor (Vision AI + speech recognition + LLMs), built in 3 hours |
 | 🇮🇳 | **Smart India Hackathon 2026** — Cleared the internal hackathon round |
+
+**Credentials:** CS50 Introduction to Databases with SQL · NPTEL Database Management System · NPTEL Python for Data Science
 
 ---
 
@@ -120,9 +159,7 @@ A cybersecurity awareness game with a neon-cyberpunk UI. You work through a simu
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-FF6A00?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0b2e)](https://www.linkedin.com/in/sahil-pahuja-789224367/)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-7B3FE4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a0b2e)](mailto:sahilpahuja2234@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-sahil__pahuja-3DFF8A?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=1a0b2e)](https://leetcode.com/u/sahil_pahuja/)
+<a href="https://www.linkedin.com/in/sahil-pahuja-789224367/"><img src="assets/badge-linkedin.svg" alt="LinkedIn"></a> <a href="mailto:sahilpahuja2234@gmail.com"><img src="assets/badge-email.svg" alt="Email"></a> <a href="https://leetcode.com/u/sahil_pahuja/"><img src="assets/badge-leetcode.svg" alt="LeetCode"></a>
 
 📍 Indore, India
 
